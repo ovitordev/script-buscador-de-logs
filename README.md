@@ -52,3 +52,23 @@ Exemplo:
 ```bash
 zcat /caminho/para/os/logs/*.gz
 ```
+
+## Exemplo de execução
+
+```text
+$ ./busca-logs.sh
+
+Digite o e-mail do remetente (from):
+teste@empresa.com
+
+Digite a data da busca (Formato: AAAAMMDD - Ex: 20260602):
+20260602
+
+Buscando logs na tela para o e-mail: teste@empresa.com na data: 20260602...
+---------------------------
+
+Jun 03 10:15:42 from=<teste@empresa.com> to=<usuario@empresa.com> Subject: Teste de envio
+
+---------------------------
+Busca finalizada.
+```
